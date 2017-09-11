@@ -1,0 +1,1 @@
+Look in the file genesis.block and find an address with 10,000 coins. Make a new transaction on the SCL blockchain from one of these addresses to your address. Don't take all 10,000 though. That's considered rude.
