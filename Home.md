@@ -1,4 +1,4 @@
 Welcome to the simplecoin.life wiki!
 
 
-[How do I get a coin?](/coin)
+[How do I get a coin?](coin)
